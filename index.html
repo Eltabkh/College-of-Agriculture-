@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>كلية الزراعة - جامعة القاهرة</title>
+    <!-- أيقونة الموقع (ورقة الشجر) -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' fill='%232ecc71'>🍃</text></svg>">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- ربط ملف CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- شاشة التحميل بخشة طائرة -->
+    <div class="preloader" id="preloader">
+        <div class="leaf-container">
+            <i class="fas fa-leaf flying-leaf"></i>
+            <div class="loading-text">كلية الزراعة</div>
+        </div>
+    </div>
+
+    <!-- زر العودة للأعلى -->
+    <button class="scroll-top" id="scrollTop"><i class="fas fa-arrow-up"></i></button>
+
+    <!-- محتوى الموقع الرئيسي -->
+    <div class="site-wrapper" id="siteWrapper" style="display: none;">
+        <!-- الهيدر -->
+        <header class="header">
+            <div class="top-bar">
+                <div class="container">
+                    <div class="contact-info">
+                        <a href="tel:+201234567890"><i class="fas fa-phone-alt"></i> 35699524+20</a>
+                        <a href="mailto:info@agr.cu.edu.eg"><i class="fas fa-envelope"></i> info@agr.cu.edu.eg</a>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <nav class="navbar">
+                <div class="container">
+                    <a href="index.html" class="logo">
+                        <i class="fas fa-leaf"></i>
+                        <span>كلية الزراعة</span>
+                    </a>
+                    <ul class="nav-menu">
+                        <li><a href="#home" class="active">الرئيسية</a></li>
+                        <li><a href="#about">عن الكلية</a></li>
+                        <li><a href="#departments">الأقسام</a></li>
+                        <li><a href="#facilities">المنشآت</a></li>
+                        <li><a href="#research">الأبحاث</a></li>
+                        <li><a href="#news">الأخبار</a></li>
+                        <li><a href="#contact">اتصل بنا</a></li>
+                    </ul>
+                    <div class="nav-actions">
+                        <button class="search-btn" id="searchBtn"><i class="fas fa-search"></i></button>
+                        <button class="menu-toggle" id="menuToggle"><i class="fas fa-bars"></i></button>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <!-- القائمة المنسدلة للجوال -->
+        <div class="mobile-menu" id="mobileMenu">
+            <button class="close-menu" id="closeMenu"><i class="fas fa-times"></i></button>
+            <ul>
+                <li><a href="#home">الرئيسية</a></li>
+                <li><a href="#about">عن الكلية</a></li>
+                <li><a href="#departments">الأقسام</a></li>
+                <li><a href="#facilities">المنشآت</a></li>
+                <li><a href="#research">الأبحاث</a></li>
+                <li><a href="#news">الأخبار</a></li>
+                <li><a href="#contact">اتصل بنا</a></li>
+            </ul>
+        </div>
+        <div class="overlay" id="overlay"></div>
+
+        <!-- القسم الرئيسي (مصغر ومتوسط) -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <h1>كلية الزراعة</h1>
+                <p>حيث العلم يلتقي بالطبيعة لبناء مستقبل أفضل</p>
+                <div class="hero-buttons">
+                    <a href="#about" class="btn btn-primary">تعرف علينا</a>
+                    <a href="#contact" class="btn btn-outline">اتصل بنا</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- الإحصائيات -->
+        <section class="stats-section">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-card"><span class="stat-number" data-target="8">0</span><span class="stat-label">أقسام علمية</span></div>
+                    <div class="stat-card"><span class="stat-number" data-target="1889">0</span><span class="stat-label">تأسست</span></div>
+                    <div class="stat-card"><span class="stat-number" data-target="50000">0</span><span class="stat-label">كتاب بمكتبة</span></div>
+                    <div class="stat-card"><span class="stat-number" data-target="300">0</span><span class="stat-label">فدان مزرعة</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- عن الكلية -->
+        <section class="about" id="about">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">عن الكلية</h2>
+                    <p class="section-subtitle">تعرف على تاريخ ورسالة كلية الزراعة</p>
+                </div>
+                <div class="about-content">
+                    <div class="about-text">
+                        <h3>تاريخ عريق منذ 1889</h3>
+                        <p>تأسست كلية الزراعة بجامعة القاهرة في 10 أكتوبر 1889 تحت اسم "مدرسة الزراعة التوفيقية" بالجيزة، وهي أول كلية زراعية في مصر والوطن العربي. احتلت جناحاً في سراي الجيزة القديم، وهو نفس موقع الكلية الحالي، وأضيف لها 300 فدان كمزرعة تعليمية.</p>
+                        <h3>الرؤية</h3>
+                        <p>تسعى كلية الزراعة إلى أن تصبح من بين المؤسسات الأكاديمية المتميزة والمعترف بها على المستوى الإقليمي في التعليم والبحث العلمي وتنمية المجتمع.</p>
+                        <h3>الرسالة</h3>
+                        <p>إعداد خريجين قادرين على المنافسة في مجالات الزراعة وعلوم الحياة، من خلال برامج متميزة في التعليم والبحث وخدمة المجتمع.</p>
+                        <div class="about-features">
+                            <div class="feature-item"><i class="fas fa-flask"></i> 15 معملاً</div>
+                            <div class="feature-item"><i class="fas fa-leaf"></i> 300 فدان</div>
+                            <div class="feature-item"><i class="fas fa-book"></i> 50,000 كتاب</div>
+                            <div class="feature-item"><i class="fas fa-globe"></i> اعتماد دولي</div>
+                        </div>
+                    </div>
+                    <div class="about-image">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKX9-uC44GXQ9_lJRYS25oeLrGhngSoIwzZ6vA6p9fng4q55Ey-9xt5ZM&s=10" alt="كلية الزراعة" onerror="this.src='https://images.unsplash.com/photo-1562774053-701939374585?w=600'">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- الأقسام العلمية -->
+        <section class="departments" id="departments">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">الأقسام العلمية</h2>
+                    <p class="section-subtitle">تضم الكلية 8 أقسام علمية متميزة</p>
+                </div>
+                <div class="departments-grid" id="departmentsGrid"></div>
+            </div>
+        </section>
+
+        <!-- المنشآت -->
+        <section class="facilities" id="facilities">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">المنشآت والمرافق</h2>
+                    <p class="section-subtitle">أحدث التجهيزات العلمية والبحثية</p>
+                </div>
+                <div class="facilities-grid" id="facilitiesGrid"></div>
+            </div>
+        </section>
+
+        <!-- الأبحاث -->
+        <section class="research" id="research">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">الأبحاث العلمية</h2>
+                    <p class="section-subtitle">أحدث الإنجازات البحثية</p>
+                </div>
+                <div class="research-grid" id="researchGrid"></div>
+            </div>
+        </section>
+
+        <!-- الأخبار -->
+        <section class="news" id="news">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">آخر الأخبار والفعاليات</h2>
+                    <p class="section-subtitle">تابع أحدث المؤتمرات والأنشطة</p>
+                </div>
+                <div class="news-grid" id="newsGrid"></div>
+            </div>
+        </section>
+
+        <!-- اتصل بنا -->
+        <section class="contact" id="contact">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">اتصل بنا</h2>
+                    <p class="section-subtitle">نحن هنا للإجابة على استفساراتكم</p>
+                </div>
+                <div class="contact-wrapper">
+                    <div class="contact-info">
+                        <div class="info-item"><i class="fas fa-map-marker-alt"></i><div><h4>العنوان</h4><p>شارع جامعة القاهرة - الجيزة</p></div></div>
+                        <div class="info-item"><i class="fas fa-phone-alt"></i><div><h4>الهاتف</h4><p>35699524+20</p></div></div>
+                        <div class="info-item"><i class="fas fa-envelope"></i><div><h4>البريد</h4><p>info@agr.cu.edu.eg</p></div></div>
+                        <div class="info-item"><i class="fas fa-globe"></i><div><h4>الموقع</h4><p>agr.cu.edu.eg</p></div></div>
+                    </div>
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group"><input type="text" placeholder="الاسم الكامل" required><i class="fas fa-user"></i></div>
+                        <div class="form-group"><input type="email" placeholder="البريد الإلكتروني" required><i class="fas fa-envelope"></i></div>
+                        <div class="form-group"><input type="text" placeholder="الموضوع"><i class="fas fa-tag"></i></div>
+                        <div class="form-group"><textarea rows="4" placeholder="رسالتك" required></textarea><i class="fas fa-comment"></i></div>
+                        <button type="submit" class="submit-btn">إرسال الرسالة <i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- تذييل الصفحة -->
+        <footer class="footer">
+            <div class="footer-wave">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320"><path fill="#2ecc71" fill-opacity="0.2" d="M0,192L48,197.3C96,203,192,213,288,208C384,203,480,181,576,181.3C672,181,768,203,864,224C960,245,1056,267,1152,261.3C1248,256,1344,224,1392,208L1440,192L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path></svg>
+            </div>
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-section">
+                        <div class="footer-logo"><i class="fas fa-leaf"></i><span>كلية الزراعة</span></div>
+                        <p>أول كلية زراعية في مصر والوطن العربي، تأسست عام 1889.</p>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                    <div class="footer-section">
+                        <h3>روابط سريعة</h3>
+                        <ul class="footer-links">
+                            <li><a href="#home"><i class="fas fa-chevron-left"></i> الرئيسية</a></li>
+                            <li><a href="#about"><i class="fas fa-chevron-left"></i> عن الكلية</a></li>
+                            <li><a href="#departments"><i class="fas fa-chevron-left"></i> الأقسام</a></li>
+                            <li><a href="#research"><i class="fas fa-chevron-left"></i> الأبحاث</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-section">
+                        <h3>تواصل معنا</h3>
+                        <ul class="footer-contact">
+                            <li><i class="fas fa-map-marker-alt"></i> الجيزة - مصر</li>
+                            <li><i class="fas fa-phone-alt"></i> 35699524+20</li>
+                            <li><i class="fas fa-envelope"></i> info@agr.cu.edu.eg</li>
+                        </ul>
+                    </div>
+                    <div class="footer-section">
+                        <h3>النشرة البريدية</h3>
+                        <p>أدخل بريدك لتصلك آخر الأخبار</p>
+                        <form class="newsletter-form">
+                            <input type="email" placeholder="بريدك الإلكتروني">
+                            <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                        </form>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>© 2026 كلية الزراعة - جامعة القاهرة | جميع الحقوق محفوظة</p>
+                    <p>تم التطوير بواسطة <span class="developer">Eng Kareem Ahmed</span></p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- النوافذ المنبثقة (مودال) -->
+    <div class="modal" id="departmentModal">
+        <div class="modal-content">
+            <div class="modal-header"><h2 id="modalTitle"></h2><button class="modal-close" id="modalClose"><i class="fas fa-times"></i></button></div>
+            <div class="modal-body" id="modalBody"></div>
+            <div class="modal-footer"><button class="btn btn-primary" id="modalCloseBtn">إغلاق</button></div>
+        </div>
+    </div>
+    <div class="modal" id="researchModal">
+        <div class="modal-content">
+            <div class="modal-header"><h2 id="researchModalTitle"></h2><button class="modal-close" id="researchModalClose"><i class="fas fa-times"></i></button></div>
+            <div class="modal-body" id="researchModalBody"></div>
+            <div class="modal-footer"><button class="btn btn-primary" id="researchModalCloseBtn">إغلاق</button></div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
